@@ -1,3 +1,10 @@
+# [2.5.0](https://github.com/stallion-tech/[secure]-stallion/compare/v2.4.2...v2.5.0) (2026-12-03)
+
+
+### Features
+
+* release 2.5.0 ([#134](https://github.com/stallion-tech/[secure]-stallion/issues/134)) ([c1c9180](https://github.com/stallion-tech/[secure]-stallion/commit/c1c918016f66d1f7ee7c1017b6861c9b1062873e)), closes [#133](https://github.com/stallion-tech/[secure]-stallion/issues/133) [#136](https://github.com/stallion-tech/[secure]-stallion/issues/136) [#140](https://github.com/stallion-tech/[secure]-stallion/issues/140) [#144](https://github.com/stallion-tech/[secure]-stallion/issues/144) [#145](https://github.com/stallion-tech/[secure]-stallion/issues/145)
+
 # [2.5.0-alpha.3](https://github.com/stallion-tech/[secure]-stallion/compare/v2.5.0-alpha.2...v2.5.0-alpha.3) (2026-10-12)
 
 
