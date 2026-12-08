@@ -179,5 +179,6 @@ export const useStallionEvents = (
 
   useEffect(() => {
     popEventsDebounced();
+    return () => popEventsDebounced.cancel();
   }, [popEventsDebounced]);
 };
