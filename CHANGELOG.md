@@ -1,3 +1,18 @@
+# [2.6.0-alpha.1](https://github.com/stallion-tech/[secure]-stallion/compare/v2.5.0...v2.6.0-alpha.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* added network request and connection timeouts for [secure] and ios ([cb5d966](https://github.com/stallion-tech/[secure]-stallion/commit/cb5d96684bc3b8775480046b23d8c46579d131b1))
+* added random uid as main identifier ([#136](https://github.com/stallion-tech/[secure]-stallion/issues/136)) ([b5512ed](https://github.com/stallion-tech/[secure]-stallion/commit/b5512ed7a322c4b693d232b0304573942d973f88))
+* stabilize logic platform parity, file cleanup refactor ([#140](https://github.com/stallion-tech/[secure]-stallion/issues/140)) ([be24e13](https://github.com/stallion-tech/[secure]-stallion/commit/be24e13efe801015c91e70741b0a2268f997e500))
+* stallion dev menu refactor ([#133](https://github.com/stallion-tech/[secure]-stallion/issues/133)) ([d4cbf8f](https://github.com/stallion-tech/[secure]-stallion/commit/d4cbf8f5700e14cff7b14fff7ea0e97a4f7225d6))
+
+
+### Features
+
+* added download time payload in download complete event ([7a0320b](https://github.com/stallion-tech/[secure]-stallion/commit/7a0320b1cb06f6cf09d63d032f78b55114be670d))
+
 # [2.5.0](https://github.com/stallion-tech/[secure]-stallion/compare/v2.4.2...v2.5.0) (2026-12-03)
 
 ### Features
