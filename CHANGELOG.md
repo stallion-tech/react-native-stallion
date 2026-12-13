@@ -1,3 +1,10 @@
+# [2.6.0-alpha.2](https://github.com/stallion-tech/[secure]-stallion/compare/v2.6.0-alpha.1...v2.6.0-alpha.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* processphoenix, error activity null cases, event sync, ios exception handler ([#150](https://github.com/stallion-tech/[secure]-stallion/issues/150)) ([913a5fa](https://github.com/stallion-tech/[secure]-stallion/commit/913a5fa0458a0afb8c4cddbe2b5ebef579eead2b))
+
 # [2.6.0-alpha.1](https://github.com/stallion-tech/[secure]-stallion/compare/v2.5.0...v2.6.0-alpha.1) (2026-12-13)
 
 
