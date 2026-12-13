@@ -81,7 +81,7 @@ export const useStallionEvents = (
               const eventIds = stallionEvents.map((event) => event.eventId);
               const eventIdString = JSON.stringify(eventIds);
               acknowledgeEventsNative(eventIdString);
-            } catch (_) {}
+            } catch (_) { }
           }
         });
       }
@@ -97,7 +97,7 @@ export const useStallionEvents = (
           syncStallionEvents(eventsArr);
           requestAnimationFrame(refreshMeta);
         }
-      } catch (_) {}
+      } catch (_) { }
     });
   }, [syncStallionEvents, refreshMeta]);
 
@@ -136,6 +136,7 @@ export const useStallionEvents = (
           case NativeEventTypesProd.STABILIZED_PROD:
           case NativeEventTypesProd.EXCEPTION_PROD:
           case NativeEventTypesProd.AUTO_ROLLED_BACK_PROD:
+          case NativeEventTypesProd.SIGNATURE_VERIFICATION_FAILED:
             stallionEventEmitter.emit(eventData);
             break;
           case NativeEventTypesStage.DOWNLOAD_PROGRESS_STAGE:
@@ -144,7 +145,7 @@ export const useStallionEvents = (
               if (progress) {
                 setProgress(progress);
               }
-            } catch (_) {}
+            } catch (_) { }
             break;
         }
       }
@@ -179,5 +180,6 @@ export const useStallionEvents = (
 
   useEffect(() => {
     popEventsDebounced();
+    return () => popEventsDebounced.cancel();
   }, [popEventsDebounced]);
 };

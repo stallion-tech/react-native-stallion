@@ -1,54 +1,75 @@
-# [2.5.0](https://github.com/stallion-tech/[secure]-stallion/compare/v2.4.2...v2.5.0) (2026-12-03)
+# [2.6.0-alpha.3](https://github.com/stallion-tech/[secure]-stallion/compare/v2.6.0-alpha.2...v2.6.0-alpha.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* updated package version ([4c07854](https://github.com/stallion-tech/[secure]-stallion/commit/4c078541da9fa68e9573ed70af5ebd22058fbbc1))
+
+# [2.6.0-alpha.2](https://github.com/stallion-tech/[secure]-stallion/compare/v2.6.0-alpha.1...v2.6.0-alpha.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* processphoenix, error activity null cases, event sync, ios exception handler ([#150](https://github.com/stallion-tech/[secure]-stallion/issues/150)) ([913a5fa](https://github.com/stallion-tech/[secure]-stallion/commit/913a5fa0458a0afb8c4cddbe2b5ebef579eead2b))
+
+# [2.6.0-alpha.1](https://github.com/stallion-tech/[secure]-stallion/compare/v2.5.0...v2.6.0-alpha.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* added network request and connection timeouts for [secure] and ios ([cb5d966](https://github.com/stallion-tech/[secure]-stallion/commit/cb5d96684bc3b8775480046b23d8c46579d131b1))
+* added random uid as main identifier ([#136](https://github.com/stallion-tech/[secure]-stallion/issues/136)) ([b5512ed](https://github.com/stallion-tech/[secure]-stallion/commit/b5512ed7a322c4b693d232b0304573942d973f88))
+* stabilize logic platform parity, file cleanup refactor ([#140](https://github.com/stallion-tech/[secure]-stallion/issues/140)) ([be24e13](https://github.com/stallion-tech/[secure]-stallion/commit/be24e13efe801015c91e70741b0a2268f997e500))
+* stallion dev menu refactor ([#133](https://github.com/stallion-tech/[secure]-stallion/issues/133)) ([d4cbf8f](https://github.com/stallion-tech/[secure]-stallion/commit/d4cbf8f5700e14cff7b14fff7ea0e97a4f7225d6))
 
 
 ### Features
 
-* release 2.5.0 ([#134](https://github.com/stallion-tech/[secure]-stallion/issues/134)) ([c1c9180](https://github.com/stallion-tech/[secure]-stallion/commit/c1c918016f66d1f7ee7c1017b6861c9b1062873e)), closes [#133](https://github.com/stallion-tech/[secure]-stallion/issues/133) [#136](https://github.com/stallion-tech/[secure]-stallion/issues/136) [#140](https://github.com/stallion-tech/[secure]-stallion/issues/140) [#144](https://github.com/stallion-tech/[secure]-stallion/issues/144) [#145](https://github.com/stallion-tech/[secure]-stallion/issues/145)
+* added download time payload in download complete event ([7a0320b](https://github.com/stallion-tech/[secure]-stallion/commit/7a0320b1cb06f6cf09d63d032f78b55114be670d))
+
+# [2.5.0](https://github.com/stallion-tech/[secure]-stallion/compare/v2.4.2...v2.5.0) (2026-12-03)
+
+### Features
+
+- release 2.5.0 ([#134](https://github.com/stallion-tech/[secure]-stallion/issues/134)) ([c1c9180](https://github.com/stallion-tech/[secure]-stallion/commit/c1c918016f66d1f7ee7c1017b6861c9b1062873e)), closes [#133](https://github.com/stallion-tech/[secure]-stallion/issues/133) [#136](https://github.com/stallion-tech/[secure]-stallion/issues/136) [#140](https://github.com/stallion-tech/[secure]-stallion/issues/140) [#144](https://github.com/stallion-tech/[secure]-stallion/issues/144) [#145](https://github.com/stallion-tech/[secure]-stallion/issues/145)
 
 # [2.5.0-alpha.3](https://github.com/stallion-tech/[secure]-stallion/compare/v2.5.0-alpha.2...v2.5.0-alpha.3) (2026-10-12)
 
-
 ### Bug Fixes
 
-* added network request and connection timeouts for [secure] and ios ([cb5d966](https://github.com/stallion-tech/[secure]-stallion/commit/cb5d96684bc3b8775480046b23d8c46579d131b1))
-
+- added network request and connection timeouts for [secure] and ios ([cb5d966](https://github.com/stallion-tech/[secure]-stallion/commit/cb5d96684bc3b8775480046b23d8c46579d131b1))
 
 ### Features
 
-* added download time payload in download complete event ([7a0320b](https://github.com/stallion-tech/[secure]-stallion/commit/7a0320b1cb06f6cf09d63d032f78b55114be670d))
+- added download time payload in download complete event ([7a0320b](https://github.com/stallion-tech/[secure]-stallion/commit/7a0320b1cb06f6cf09d63d032f78b55114be670d))
 
 # [2.5.0-alpha.1](https://github.com/stallion-tech/[secure]-stallion/compare/v2.4.3-alpha.3...v2.5.0-alpha.1) (2026-10-12)
 
-
 ### Bug Fixes
 
-* added network request and connection timeouts for [secure] and ios ([cb5d966](https://github.com/stallion-tech/[secure]-stallion/commit/cb5d96684bc3b8775480046b23d8c46579d131b1))
-
+- added network request and connection timeouts for [secure] and ios ([cb5d966](https://github.com/stallion-tech/[secure]-stallion/commit/cb5d96684bc3b8775480046b23d8c46579d131b1))
 
 ### Features
 
-* added download time payload in download complete event ([7a0320b](https://github.com/stallion-tech/[secure]-stallion/commit/7a0320b1cb06f6cf09d63d032f78b55114be670d))
+- added download time payload in download complete event ([7a0320b](https://github.com/stallion-tech/[secure]-stallion/commit/7a0320b1cb06f6cf09d63d032f78b55114be670d))
 
 ## [2.4.3-alpha.3](https://github.com/stallion-tech/[secure]-stallion/compare/v2.4.3-alpha.2...v2.4.3-alpha.3) (2026-09-27)
 
-
 ### Bug Fixes
 
-* stabilize logic platform parity, file cleanup refactor ([#140](https://github.com/stallion-tech/[secure]-stallion/issues/140)) ([be24e13](https://github.com/stallion-tech/[secure]-stallion/commit/be24e13efe801015c91e70741b0a2268f997e500))
+- stabilize logic platform parity, file cleanup refactor ([#140](https://github.com/stallion-tech/[secure]-stallion/issues/140)) ([be24e13](https://github.com/stallion-tech/[secure]-stallion/commit/be24e13efe801015c91e70741b0a2268f997e500))
 
 ## [2.4.3-alpha.2](https://github.com/stallion-tech/react-native-stallion/compare/v2.4.3-alpha.1...v2.4.3-alpha.2) (2026-08-26)
 
-
 ### Bug Fixes
 
-* added random uid as main identifier ([#136](https://github.com/stallion-tech/react-native-stallion/issues/136)) ([b5512ed](https://github.com/stallion-tech/react-native-stallion/commit/b5512ed7a322c4b693d232b0304573942d973f88))
+- added random uid as main identifier ([#136](https://github.com/stallion-tech/react-native-stallion/issues/136)) ([b5512ed](https://github.com/stallion-tech/react-native-stallion/commit/b5512ed7a322c4b693d232b0304573942d973f88))
 
 ## [2.4.3-alpha.1](https://github.com/stallion-tech/react-native-stallion/compare/v2.4.2...v2.4.3-alpha.1) (2026-08-13)
 
-
 ### Bug Fixes
 
-* stallion dev menu refactor ([#133](https://github.com/stallion-tech/react-native-stallion/issues/133)) ([d4cbf8f](https://github.com/stallion-tech/react-native-stallion/commit/d4cbf8f5700e14cff7b14fff7ea0e97a4f7225d6))
+- stallion dev menu refactor ([#133](https://github.com/stallion-tech/react-native-stallion/issues/133)) ([d4cbf8f](https://github.com/stallion-tech/react-native-stallion/commit/d4cbf8f5700e14cff7b14fff7ea0e97a4f7225d6))
 
 ## [2.4.2](https://github.com/stallion-tech/react-native-stallion/compare/v2.4.1...v2.4.2) (2026-08-08)
 
