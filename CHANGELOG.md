@@ -1,3 +1,10 @@
+# [2.6.0-alpha.3](https://github.com/stallion-tech/[secure]-stallion/compare/v2.6.0-alpha.2...v2.6.0-alpha.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* updated package version ([4c07854](https://github.com/stallion-tech/[secure]-stallion/commit/4c078541da9fa68e9573ed70af5ebd22058fbbc1))
+
 # [2.6.0-alpha.2](https://github.com/stallion-tech/[secure]-stallion/compare/v2.6.0-alpha.1...v2.6.0-alpha.2) (2026-12-13)
 
 
